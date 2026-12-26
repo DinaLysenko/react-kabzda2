@@ -22,7 +22,8 @@ function App() {
                    setSwitchOn={setSwitchOn}/>
             <Accordion title="Menu"
                        menuCollapsed={menuCollapsed}
-                       setMenuCollapsed={() => setMenuCollapsed(!menuCollapsed)}/>
+                       setMenuCollapsed={() => setMenuCollapsed(!menuCollapsed)}
+            />
             <Rating ratingValue={ratingValue}
                     setRatingValue={setRatingValue}/>
         </>

@@ -1,6 +1,8 @@
+import type {State} from './reducer.tsx';
+
 type Props = {
     title: string
-    collapsed: boolean
+    collapsed: State
     onClick: (collapsed:boolean) => void
 }
 export const AccordionTitle=({title, onClick, collapsed}:Props)=>{
